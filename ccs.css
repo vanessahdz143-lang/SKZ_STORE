@@ -1,0 +1,296 @@
+/* ===========================
+   ESTILOS GENERALES
+=========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#111;
+    color:white;
+}
+
+/* ===========================
+   HEADER
+=========================== */
+
+header{
+    background:#990000;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 40px;
+    box-shadow:0 3px 10px black;
+}
+
+.logo h1{
+    color:white;
+    font-size:35px;
+}
+
+.logo p{
+    color:#ddd;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+}
+
+nav li{
+    margin-left:25px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    font-weight:bold;
+    transition:.3s;
+}
+
+nav a:hover{
+    color:#ff4d4d;
+}
+
+/* ===========================
+   BANNER
+=========================== */
+
+.banner{
+    text-align:center;
+    padding:100px 20px;
+    background:linear-gradient(rgba(0,0,0,.7),rgba(0,0,0,.7)),
+    url("../img/banner.jpg");
+    background-size:cover;
+    background-position:center;
+}
+
+.banner h2{
+    font-size:50px;
+    margin-bottom:20px;
+}
+
+.banner p{
+    font-size:20px;
+    margin-bottom:30px;
+}
+
+.banner button{
+    background:#c40000;
+    color:white;
+    border:none;
+    padding:15px 35px;
+    font-size:18px;
+    border-radius:8px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.banner button:hover{
+    background:red;
+    transform:scale(1.05);
+}
+
+/* ===========================
+   BUSCADOR
+=========================== */
+
+.buscador{
+    text-align:center;
+    margin:40px;
+}
+
+.buscador input{
+    width:300px;
+    padding:12px;
+    border:none;
+    border-radius:8px;
+}
+
+.buscador button{
+    padding:12px 20px;
+    border:none;
+    background:#c40000;
+    color:white;
+    border-radius:8px;
+    cursor:pointer;
+}
+
+/* ===========================
+   CATEGORÍAS
+=========================== */
+
+.categorias{
+    padding:40px;
+    text-align:center;
+}
+
+.cards{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:20px;
+    margin-top:30px;
+}
+
+.card{
+    width:220px;
+    background:#222;
+    padding:30px;
+    border-radius:12px;
+    transition:.3s;
+    cursor:pointer;
+}
+
+.card:hover{
+    background:#c40000;
+    transform:translateY(-10px);
+}
+
+/* ===========================
+   PRODUCTOS
+=========================== */
+
+.destacados{
+    padding:50px;
+}
+
+.destacados h2{
+    text-align:center;
+    margin-bottom:40px;
+}
+
+.productos{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:35px;
+}
+
+.producto{
+    width:260px;
+    background:#222;
+    border-radius:15px;
+    padding:20px;
+    text-align:center;
+    transition:.3s;
+}
+
+.producto:hover{
+    transform:scale(1.05);
+    box-shadow:0 0 15px red;
+}
+
+.producto img{
+    width:100%;
+    border-radius:10px;
+}
+
+.producto h3{
+    margin:15px 0;
+}
+
+.producto p{
+    color:#ff5e5e;
+    font-size:20px;
+    font-weight:bold;
+}
+
+.producto button{
+    margin-top:15px;
+    width:100%;
+    padding:12px;
+    border:none;
+    border-radius:8px;
+    background:#c40000;
+    color:white;
+    cursor:pointer;
+}
+
+.producto button:hover{
+    background:red;
+}
+
+/* ===========================
+   COOKIES
+=========================== */
+
+.cookies{
+    position:fixed;
+    bottom:20px;
+    left:20px;
+    background:#222;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 0 10px black;
+}
+
+.cookies button{
+    margin-top:10px;
+    margin-right:10px;
+    padding:10px 15px;
+    border:none;
+    border-radius:5px;
+    background:#c40000;
+    color:white;
+    cursor:pointer;
+}
+
+/* ===========================
+   FOOTER
+=========================== */
+
+footer{
+    margin-top:50px;
+    background:#990000;
+    text-align:center;
+    padding:30px;
+}
+
+footer p{
+    margin-top:10px;
+}
+
+/* ===========================
+   RESPONSIVE
+=========================== */
+
+@media(max-width:768px){
+
+header{
+    flex-direction:column;
+}
+
+nav ul{
+    flex-direction:column;
+    margin-top:20px;
+}
+
+nav li{
+    margin:10px 0;
+}
+
+.banner h2{
+    font-size:35px;
+}
+
+.productos{
+    flex-direction:column;
+    align-items:center;
+}
+
+.cards{
+    flex-direction:column;
+    align-items:center;
+}
+
+.buscador input{
+    width:90%;
+    margin-bottom:10px;
+}
+
+}

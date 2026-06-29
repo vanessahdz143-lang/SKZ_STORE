@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Login | SKZ STORE</title>
+    <link rel="stylesheet" href="ccs.css">
+</head>
+
+<body>
+
+<header>
+    <div class="logo">
+        <h1>SKZ STORE</h1>
+        <p>Iniciar Sesión</p>
+    </div>
+
+    <nav>
+        <ul>
+  <li><a href="index.html">Inicio</a></li>
+        <li><a href="login html.html">Login</a></li>
+        <li><a href="registrohtml.html">Registro</a></li>
+        <li><a href="productos html.html">Productos</a></li>
+        <li><a href="carrito html.html">Carrito</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section class="formulario">
+
+    <h2>Iniciar Sesión</h2>
+
+    <form onsubmit="return login()">
+
+        <input type="text" placeholder="Usuario" id="user" required><br><br>
+
+        <input type="password" placeholder="Contraseña" id="pass" required><br><br>
+
+        <button type="submit">Entrar</button>
+
+    </form>
+
+</section>
+
+<script>
+        function login() {
+            let user = document.getElementById("user").value;
+            let pass = document.getElementById("pass").value;
+
+            if(user === "" || pass === "") {
+                alert("Llena todos los campos ❌");
+                return false;
+            }
+
+            alert("Bienvenido/a a SKZ STORE 💖");
+            return true;
+        }
+    </script>
+    <script src="js.js"></script>
+</body>
+</html>
